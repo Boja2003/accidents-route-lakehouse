@@ -1,0 +1,22 @@
+run_id;annee;code;couche;description;gravite;nb_ko;total;pct_ko;seuil_pct;statut;controle_le
+20261218-095115-836400;2024;S01a;silver;Aucune ligne perdue entre bronze et silver (hors quarantaine) - caracteristiques;BLOQUANT;0;54402;0.0;0.0;OK;2026-12-18 09:51:19.360454
+20261218-095115-836400;2024;S01b;silver;Aucune ligne perdue entre bronze et silver (hors quarantaine) - vehicules;BLOQUANT;0;92678;0.0;0.0;OK;2026-12-18 09:51:19.364452
+20261218-095115-836400;2024;S01c;silver;Aucune ligne perdue entre bronze et silver (hors quarantaine) - usagers;BLOQUANT;0;125187;0.0;0.0;OK;2026-12-18 09:51:19.36793
+20261218-095115-836400;2024;S01d;silver;Tables silver non vides;BLOQUANT;0;4;0.0;0.0;OK;2026-12-18 09:51:19.371702
+20261218-095115-836400;2024;S02;silver;Clé num_acc unique dans caracteristiques;BLOQUANT;0;54402;0.0;0.0;OK;2026-12-18 09:51:19.377828
+20261218-095115-836400;2024;S03;silver;Clé id_vehicule unique dans vehicules;BLOQUANT;0;92678;0.0;0.0;OK;2026-12-18 09:51:19.383793
+20261218-095115-836400;2024;S04;silver;Clé id_usager unique dans usagers;BLOQUANT;0;125187;0.0;0.0;OK;2026-12-18 09:51:19.392005
+20261218-095115-836400;2024;S05;silver;Une seule ligne lieux par accident après dédoublonnage;BLOQUANT;0;54402;0.0;0.0;OK;2026-12-18 09:51:19.399295
+20261218-095115-836400;2024;S06;silver;Gravité (grav) renseignée pour chaque usager;BLOQUANT;0;125187;0.0;0.0;OK;2026-12-18 09:51:19.405851
+20261218-095115-836400;2024;S07;silver;Date d'accident valide;BLOQUANT;0;54402;0.0;0.0;OK;2026-12-18 09:51:19.409866
+20261218-095115-836400;2024;S08;silver;Usager rattaché à un véhicule connu;ALERTE;0;125187;0.0;0.5;OK;2026-12-18 09:51:19.435543
+20261218-095115-836400;2024;S09;silver;Accident avec au moins une ligne lieux;ALERTE;0;54402;0.0;1.0;OK;2026-12-18 09:51:19.442055
+20261218-095115-836400;2024;S10;silver;Coordonnées GPS valides (dans les bornes France);ALERTE;435;54402;0.8;5.0;OK;2026-12-18 09:51:19.445266
+20261218-095115-836400;2024;S11;silver;"nbv convertible en entier (ex. '#VALEURMULTI')";ALERTE;50;70248;0.071;1.0;OK;2026-12-18 09:51:19.45067
+20261218-095115-836400;2024;S12;silver;Vitesse maximale autorisée plausible (5-130 km/h);ALERTE;56;54402;0.103;2.0;OK;2026-12-18 09:51:19.453483
+20261218-095115-836400;2024;S13;silver;Âge calculable (année de naissance présente et plausible);ALERTE;2579;125187;2.06;5.0;OK;2026-12-18 09:51:19.456474
+20261218-095115-836400;2024;S14;silver;Volume mis en quarantaine (toutes tables);BLOQUANT;0;272267;0.0;1.0;OK;2026-12-18 09:51:19.459216
+20261218-095115-836400;2024;G01;gold;Réconciliation : autant d'accidents en gold qu'en silver;BLOQUANT;0;54402;0.0;0.0;OK;2026-12-18 09:51:19.863758
+20261218-095115-836400;2024;G02;gold;Réconciliation : somme nb_usagers = nombre d'usagers silver;BLOQUANT;0;125187;0.0;0.0;OK;2026-12-18 09:51:19.868621
+20261218-095115-836400;2024;G03;gold;Clés étrangères de fact_accidents toutes résolues;BLOQUANT;0;54402;0.0;0.0;OK;2026-12-18 09:51:19.873173
+20261218-095115-836400;2024;G04;gold;Accident corporel avec au moins une victime (définition BAAC);ALERTE;0;54402;0.0;1.0;OK;2026-12-18 09:51:19.876255

@@ -1,0 +1,12 @@
+# Données générées par le pipeline (landing, entrepôt, export, logs)
+/data/
+*.duckdb
+*.duckdb.wal
+
+# La copie de la couche gold utilisée par le tableau de bord, elle, est versionnée : dashboard/data/
+
+__pycache__/
+.pytest_cache/
+.venv/
+.idea/
+.playwright-mcp/
